@@ -23,7 +23,7 @@ export const authOptions: AuthOptions = {
   ],
   session: { strategy: "jwt" },
   secret: process.env.NEXTAUTH_SECRET,
-  pages: { signIn: "/login" },
+  pages: { signIn: "/admin/login" },
   callbacks: {
     async session({ session, token }) {
       if (token && session.user) {

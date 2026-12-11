@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default async function DashboardLayout({ children }: { children: React.ReactNode }) {
   const session = await getServerSession(authOptions);
   if (!session) {
-    redirect("/login?callbackUrl=/dashboard");
+    redirect("/admin/login?callbackUrl=/dashboard");
   }
   return (
     <div className="flex flex-col min-h-screen" >

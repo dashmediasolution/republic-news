@@ -6,7 +6,7 @@ const PUBLIC_HOST = process.env.NEXT_PUBLIC_APP_URL || 'republicnews.com';
 const DASHBOARD_HOST = `dashboard.${PUBLIC_HOST}`;
 
 // 2. Specify paths that should always be public, even on the dashboard domain
-const PUBLIC_PATHS = ['/login', '/signup']; 
+const PUBLIC_PATHS = ['/admin/login', '/signup']; 
 
 export function middleware(request: NextRequest) {
   // 3. Get the host and pathname
